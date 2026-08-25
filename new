@@ -1,0 +1,298 @@
+abigalfruhling@JYYF7J3QYX Country-Database % brew install python@3.11
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Homebrew collects anonymous analytics.
+Read the analytics documentation (and how to opt-out) here:
+  https://docs.brew.sh/Analytics
+No analytics have been recorded yet (nor will be during this `brew` run).
+
+==> Homebrew is run entirely by unpaid volunteers. Please consider donating:
+  https://github.com/Homebrew/brew#-donations
+
+==> Auto-updated Homebrew!
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+awww: Answer to your Wayland Wallpaper Woes
+b4n: Terminal user interface (TUI) for Kubernetes API written in Rust
+bluetuith: Cross-platform TUI bluetooth manager
+cliphist: Wayland clipboard manager with support for multimedia
+cuttlefish: Build compacted de Bruijn graphs from references or reads
+delly: Structural variant discovery by paired-end and split-read analysis
+dnsglobe: Global DNS propagation checker TUI
+evnx: Comprehensive CLI tool for managing .env files
+fluxcd: Open and extensible continuous delivery solution for Kubernetes
+fusesoc: Package manager and build abstraction tool for HDL code
+honker: SQLite message queue extension
+httpx2: HTTP client library for Python
+inshellisense: IDE style command-line auto complete
+kata: Local-first, federated issue tracker for humans and coding agents
+lazy-tmux: Save all your tmux sessions and lazy restore them
+lazyrsync: Terminal UI for rsync, written in Rust
+lfk: Terminal user interface for navigating and managing Kubernetes clusters
+libyang: YANG data modeling language library
+livebook-cli: Code notebooks for Elixir developers
+lld@22: LLVM Project Linker
+llvm@22: Next-gen compiler infrastructure
+modal: Client library and CLI for Modal
+nats: Utility for NATS Server and JetStream administration
+network-doctor: Network troubleshooting TUI
+oh-my-reddit: Beautiful Reddit threads, live in your terminal
+open-code-review: AI-powered code review tool with deterministic pipelines and an LLM agent
+opencrabs: Autonomous, self-improving AI agent in a single Rust binary
+openkermit: Scriptable network and serial communication for UNIX and VMS
+oxvg: Fastest SVG toolchain for optimisation, minification, linting, and actions
+pear: Peer-to-peer application runtime
+podcast-dl: CLI for downloading and archiving podcasts
+rammap: Extensible and performant aligner and read mapper
+seqwish: Alignment to variation graph inducer
+svlang: SystemVerilog compiler and language services
+systemd-lsp: Language server for systemd unit files
+tytanic: Test runner for Typst projects
+usbtree: Live USB device tree in your terminal
+vapoursynth-vszip: VapourSynth Zig Image Process
+vi-sql: Terminal UI for SQL databases
+worm-scraper: Scrape Worm, Ward, and Glow-worm web serials into EPUB ebooks
+xmedcon: Medical image conversion toolkit
+
+==> Downloading bottle manifests
+✔︎ Bottle Manifest python@3.11 (3.11.16)                                                                                           Downloaded  103.6KB/103.6KB
+==> Would install 1 formula:
+python@3.11
+==> Would install 6 dependencies for python@3.11:
+mpdecimal
+ca-certificates
+openssl@3
+readline
+sqlite
+xz
+==> Do you want to proceed with the installation? [y/n]
+==> Fetching downloads for: python@3.11
+✔︎ Bottle Manifest ca-certificates (2026-08-13)                                                                                    Downloaded    9.4KB/  9.4KB
+✔︎ Bottle Manifest mpdecimal (4.0.1)                                                                                               Downloaded   11.9KB/ 11.9KB
+✔︎ Bottle Manifest openssl@3 (3.6.3)                                                                                               Downloaded   12.0KB/ 12.0KB
+✔︎ Bottle Manifest xz (5.8.3)                                                                                                      Downloaded   11.8KB/ 11.8KB
+✔︎ Bottle Manifest readline (8.3.3)                                                                                                Downloaded   10.0KB/ 10.0KB
+✔︎ Bottle Manifest sqlite (3.53.4)                                                                                                 Downloaded   32.0KB/ 32.0KB
+✔︎ Bottle ca-certificates (2026-08-13)                                                                                             Downloaded  112.2KB/112.2KB
+✔︎ Bottle mpdecimal (4.0.1)                                                                                                        Downloaded  186.2KB/186.2KB
+✔︎ Bottle sqlite (3.53.4)                                                                                                          Downloaded    2.5MB/  2.5MB
+✔︎ Bottle readline (8.3.3)                                                                                                         Downloaded  757.9KB/757.9KB
+✔︎ Bottle xz (5.8.3)                                                                                                               Downloaded  770.8KB/770.8KB
+✔︎ Bottle python@3.11 (3.11.16)                                                                                                    Downloaded   15.3MB/ 15.3MB
+✔︎ Bottle openssl@3 (3.6.3)                                                                                                        Downloaded   10.9MB/ 10.9MB
+==> Installing dependencies for python@3.11: mpdecimal, ca-certificates, openssl@3, readline, sqlite and xz
+==> Installing python@3.11 dependency: mpdecimal
+==> Pouring mpdecimal--4.0.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/mpdecimal/4.0.1: 22 files, 625.0KB
+==> Installing python@3.11 dependency: ca-certificates
+==> Pouring ca-certificates--2026-08-13.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-08-13: 5 files, 204.3KB
+==> Installing python@3.11 dependency: openssl@3
+==> Pouring openssl@3--3.6.3.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@3/3.6.3: 7,633 files, 37.6MB
+==> Installing python@3.11 dependency: readline
+==> Pouring readline--8.3.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/readline/8.3.3: 56 files, 2.6MB
+==> Installing python@3.11 dependency: sqlite
+==> Pouring sqlite--3.53.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/sqlite/3.53.4: 13 files, 5.3MB
+==> Installing python@3.11 dependency: xz
+==> Pouring xz--5.8.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/xz/5.8.3: 96 files, 2.6MB
+==> Installing python@3.11
+==> Pouring python@3.11--3.11.16.arm64_tahoe.bottle.tar.gz
+Looking in links: /private/tmp/tmp4k5o0pn3
+Processing /private/tmp/tmp4k5o0pn3/setuptools-84.0.0-py3-none-any.whl
+Processing /private/tmp/tmp4k5o0pn3/pip-26.2.1-py3-none-any.whl
+Installing collected packages: setuptools, pip
+  WARNING: The scripts pip3 and pip3.11 are installed in '/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+
+Successfully installed pip-26.2.1 setuptools-84.0.0
+Using pip 26.2.1 from /opt/homebrew/lib/python3.11/site-packages/pip (python 3.11)
+Processing /opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/ensurepip/_bundled/setuptools-84.0.0-py3-none-any.whl
+Processing /opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/ensurepip/_bundled/pip-26.2.1-py3-none-any.whl
+Processing /opt/homebrew/Cellar/python@3.11/3.11.16/libexec/wheel-0.48.0-py3-none-any.whl
+Installing collected packages: wheel, setuptools, pip
+  Creating /private/tmp/pip-target-s6jxhd1f/bin
+  changing mode of /private/tmp/pip-target-s6jxhd1f/bin/wheel to 755
+  changing mode of /private/tmp/pip-target-s6jxhd1f/bin/pip to 755
+  changing mode of /private/tmp/pip-target-s6jxhd1f/bin/pip3 to 755
+  changing mode of /private/tmp/pip-target-s6jxhd1f/bin/pip3.11 to 755
+
+Successfully installed pip-26.2.1 setuptools-84.0.0 wheel-0.48.0
+==> Caveats
+Python is installed as
+  /opt/homebrew/bin/python3.11
+
+Unversioned and major-versioned symlinks `python`, `python3`, `python-config`, `python3-config`, `pip`, `pip3`, etc. pointing to
+`python3.11`, `python3.11-config`, `pip3.11` etc., respectively, are installed into
+  /opt/homebrew/opt/python@3.11/libexec/bin
+
+You can install Python packages with
+  pip3.11 install <package>
+They will install into the site-package directory
+  /opt/homebrew/lib/python3.11/site-packages
+
+`idle3.11` requires tkinter, which is available separately:
+  brew install python-tk@3.11
+
+gdbm (`dbm.gnu`) is no longer included in this formula, but it is available separately:
+  brew install python-gdbm@3.11
+`dbm.ndbm` changed database backends in Homebrew Python 3.11.
+If you need to read a database from a previous Homebrew Python created via `dbm.ndbm`,
+you'll need to read your database using the older version of Homebrew Python and convert to another format.
+`dbm` still defaults to `dbm.gnu` when it is installed.
+
+If you do not need a specific version of Python, and always want Homebrew's `python3` in your PATH:
+  brew install python3
+
+For more information about Homebrew and Python, see: https://docs.brew.sh/Homebrew-and-Python
+==> Summary
+🍺  /opt/homebrew/Cellar/python@3.11/3.11.16: 3,304 files, 64.2MB
+==> Running `brew cleanup python@3.11`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Caveats
+==> python@3.11
+Python is installed as
+  /opt/homebrew/bin/python3.11
+
+Unversioned and major-versioned symlinks `python`, `python3`, `python-config`, `python3-config`, `pip`, `pip3`, etc. pointing to
+`python3.11`, `python3.11-config`, `pip3.11` etc., respectively, are installed into
+  /opt/homebrew/opt/python@3.11/libexec/bin
+
+You can install Python packages with
+  pip3.11 install <package>
+They will install into the site-package directory
+  /opt/homebrew/lib/python3.11/site-packages
+
+`idle3.11` requires tkinter, which is available separately:
+  brew install python-tk@3.11
+
+gdbm (`dbm.gnu`) is no longer included in this formula, but it is available separately:
+  brew install python-gdbm@3.11
+`dbm.ndbm` changed database backends in Homebrew Python 3.11.
+If you need to read a database from a previous Homebrew Python created via `dbm.ndbm`,
+you'll need to read your database using the older version of Homebrew Python and convert to another format.
+`dbm` still defaults to `dbm.gnu` when it is installed.
+
+If you do not need a specific version of Python, and always want Homebrew's `python3` in your PATH:
+  brew install python3
+
+For more information about Homebrew and Python, see: https://docs.brew.sh/Homebrew-and-Python
+abigalfruhling@JYYF7J3QYX Country-Database % python3.11 -m pip install pgvector
+Collecting pgvector
+  Downloading pgvector-0.5.0-py3-none-any.whl.metadata (19 kB)
+Downloading pgvector-0.5.0-py3-none-any.whl (30 kB)
+Installing collected packages: pgvector
+Successfully installed pgvector-0.5.0
+abigalfruhling@JYYF7J3QYX Country-Database % brew install postgresql 
+==> Downloading bottle manifests
+✔︎ Bottle Manifest postgresql@18 (18.6)                                                                                            Downloaded  138.4KB/138.4KB
+==> Would install 1 formula:
+postgresql@18
+==> Would install 7 dependencies for postgresql@18:
+icu4c@78
+krb5
+lz4
+zstd
+json-c
+libunistring
+gettext
+==> Do you want to proceed with the installation? [y/n]
+==> Fetching downloads for: postgresql@18
+✔︎ Bottle Manifest krb5 (1.22.2)                                                                                                   Downloaded   16.3KB/ 16.3KB
+✔︎ Bottle Manifest icu4c@78 (78.3)                                                                                                 Downloaded    9.7KB/  9.7KB
+✔︎ Bottle Manifest lz4 (1.10.0)                                                                                                    Downloaded   13.8KB/ 13.8KB
+✔︎ Bottle Manifest json-c (0.19)                                                                                                   Downloaded    7.2KB/  7.2KB
+✔︎ Bottle Manifest zstd (1.5.7_1)                                                                                                  Downloaded   13.2KB/ 13.2KB
+✔︎ Bottle Manifest gettext (1.0)                                                                                                   Downloaded   21.6KB/ 21.6KB
+✔︎ Bottle krb5 (1.22.2)                                                                                                            Downloaded    1.3MB/  1.3MB
+✔︎ Bottle Manifest libunistring (1.4.2)                                                                                            Downloaded    7.3KB/  7.3KB
+✔︎ Bottle lz4 (1.10.0)                                                                                                             Downloaded  279.7KB/279.7KB
+✔︎ Bottle json-c (0.19)                                                                                                            Downloaded  106.9KB/106.9KB
+✔︎ Bottle zstd (1.5.7_1)                                                                                                           Downloaded  793.6KB/793.6KB
+✔︎ Bottle libunistring (1.4.2)                                                                                                     Downloaded    1.9MB/  1.9MB
+✔︎ Bottle icu4c@78 (78.3)                                                                                                          Downloaded   31.8MB/ 31.8MB
+✔︎ Bottle postgresql@18 (18.6)                                                                                                     Downloaded   20.8MB/ 20.8MB
+✔︎ Bottle gettext (1.0)                                                                                                            Downloaded   10.2MB/ 10.2MB
+==> Installing dependencies for postgresql@18: icu4c@78, krb5, lz4, zstd, json-c, libunistring and gettext
+==> Installing postgresql@18 dependency: icu4c@78
+==> Pouring icu4c@78--78.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/icu4c@78/78.3: 279 files, 87.5MB
+==> Installing postgresql@18 dependency: krb5
+==> Pouring krb5--1.22.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/krb5/1.22.2: 163 files, 5.2MB
+==> Installing postgresql@18 dependency: lz4
+==> Pouring lz4--1.10.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/lz4/1.10.0: 24 files, 750.5KB
+==> Installing postgresql@18 dependency: zstd
+==> Pouring zstd--1.5.7_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/zstd/1.5.7_1: 32 files, 2.3MB
+==> Installing postgresql@18 dependency: json-c
+==> Pouring json-c--0.19.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/json-c/0.19: 34 files, 360.5KB
+==> Installing postgresql@18 dependency: libunistring
+==> Pouring libunistring--1.4.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libunistring/1.4.2: 59 files, 5.7MB
+==> Installing postgresql@18 dependency: gettext
+==> Pouring gettext--1.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/gettext/1.0: 2,499 files, 34.9MB
+==> Installing postgresql@18
+==> Pouring postgresql@18--18.6.arm64_tahoe.bottle.tar.gz
+The files belonging to this database system will be owned by user "abigalfruhling".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+fixing permissions on existing directory /opt/homebrew/var/postgresql@18 ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... America/New_York
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+
+Success. You can now start the database server using:
+
+    '/opt/homebrew/Cellar/postgresql@18/18.6/bin/pg_ctl' -D '/opt/homebrew/var/postgresql@18' -l logfile start
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+==> Caveats
+This formula has created a default database cluster with:
+  initdb --locale=en_US.UTF-8 -E UTF-8 /opt/homebrew/var/postgresql@18
+
+When uninstalling, some dead symlinks are left behind so you may want to run:
+  brew cleanup --prune-prefix
+
+To start postgresql@18 now and restart at login:
+  brew services start postgresql@18
+Or, if you don't want/need a background service you can just run:
+  LC_ALL="en_US.UTF-8" /opt/homebrew/opt/postgresql@18/bin/postgres -D /opt/homebrew/var/postgresql@18
+==> Summary
+🍺  /opt/homebrew/Cellar/postgresql@18/18.6: 3,872 files, 77.7MB
+==> Running `brew cleanup postgresql@18`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Caveats
+==> postgresql@18
+This formula has created a default database cluster with:
+  initdb --locale=en_US.UTF-8 -E UTF-8 /opt/homebrew/var/postgresql@18
+
+When uninstalling, some dead symlinks are left behind so you may want to run:
+  brew cleanup --prune-prefix
+
+To start postgresql@18 now and restart at login:
+  brew services start postgresql@18
+Or, if you don't want/need a background service you can just run:
+  LC_ALL="en_US.UTF-8" /opt/homebrew/opt/postgresql@18/bin/postgres -D /opt/homebrew/var/postgresql@18
