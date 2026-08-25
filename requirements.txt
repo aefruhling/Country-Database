@@ -1,0 +1,38 @@
+# Everything this project needs. Install with:
+#
+#     source .venv/bin/activate
+#     pip install -r requirements.txt
+#
+# Nothing here phones home at runtime. The two models run on this machine.
+
+# --- The database ---------------------------------------------------------
+psycopg[binary]==3.2.3      # talks to PostgreSQL
+psycopg-pool==3.2.4         # reuses connections instead of reopening them
+pgvector==0.3.6             # lets us store and search the text fingerprints
+
+# --- The two local models -------------------------------------------------
+onnxruntime==1.20.1         # runs model.onnx and cross_encoder_model.onnx
+tokenizers==0.21.0          # splits text into pieces the models understand
+numpy==2.2.1                # the maths underneath
+
+# --- Reading the source list and PDFs ------------------------------------
+PyYAML==6.0.2               # reads scrapers/sources.yaml
+pypdf==5.1.0                # pulls the text out of PDF reports
+
+# --- Reading websites -----------------------------------------------------
+requests==2.34.2            # fetches pages
+beautifulsoup4==4.15.0      # finds the links to articles on a page
+lxml==6.0.2                 # the fast engine beautifulsoup uses
+trafilatura==2.2.0          # pulls the ARTICLE out of a page and throws away
+                            # the menus, cookie banners and footers. Doing this
+                            # badly is the single biggest quality risk in the
+                            # whole project: if menu text ends up inside saved
+                            # documents, every page from a site starts to look
+                            # like every other, and duplicate-spotting quietly
+                            # stops working.
+
+# --- Settings -------------------------------------------------------------
+python-dotenv==1.0.1        # reads the .env settings file
+
+# --- Testing (not needed to run anything, only to check it works) --------
+pytest==8.3.4

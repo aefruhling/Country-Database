@@ -216,3 +216,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==============================================================
+#  COUNTRY FEATURE DATABASE — things that must never be committed
+# ==============================================================
+
+# The two AI models (about 181MB together), plus the tokenizer
+# files that pair with them. They live on each machine, copied
+# by hand. Committing them would bloat this project permanently
+# and can't easily be undone.
+*.onnx
+tokenizer.json
+*_tokenizer.json
+
+# macOS Finder metadata — never useful to commit.
+.DS_Store
+
+# PDF reports you drop in. These are often copyrighted, and some
+# are not ours to redistribute, so they stay on your machine.
+# The list that DESCRIBES them (scrapers/sources.yaml) IS shared.
+sources/uploads/*
+!sources/uploads/.gitkeep
+
+# Scratch space for one-off checks.
+scratch/

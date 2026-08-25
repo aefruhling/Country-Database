@@ -1,0 +1,650 @@
+
+# ==============================================================================
+#
+#   SOURCE LIST
+#
+#   This file controls everything the project reads. If it is not listed
+#   here, we do not read it. You do not need to know any code to change
+#   this file -- it is just a list.
+#
+#   ----------------------------------------------------------------------
+#   AFTER ANY CHANGE, RUN THIS ONE COMMAND TO CHECK YOUR WORK:
+#
+#       python -m scrapers check
+#
+#   It will either say "all good" or tell you, in plain English, which
+#   line has a problem and what to put there instead. It does not change
+#   anything, so run it as often as you like.
+#   ----------------------------------------------------------------------
+#
+#   TO ADD A WEBSITE
+#     1. Scroll down to the line that says "sources:".
+#     2. Copy one of the existing blocks, from its "- name:" line down to
+#        its "active:" line.
+#     3. Paste it at the bottom of that list.
+#     4. Change the values to match the new site. Leave anything you do
+#        not know blank.
+#     5. Save the file and run the check command above.
+#
+#   TO REMOVE A WEBSITE
+#     Either delete its block, or simply change "active: true" to
+#     "active: false".
+#
+#     Either way we stop reading from it. Nothing already saved from it is
+#     deleted -- our records cite their sources, so older records keep
+#     pointing at what they were based on. Removing a source changes what
+#     happens from now on, not what already happened.
+#
+#   TO ADD A PDF REPORT
+#     See the "pdfs:" section at the bottom of this file.
+#
+#   ----------------------------------------------------------------------
+#   WHAT EACH SETTING MEANS
+#
+#     name          Anything you would recognise it by. Shown in reports.
+#
+#     url           The web address to read. Copy it from your browser.
+#
+#     countries     Which countries this source is useful for, in square
+#                   brackets: [China] or [China, Russia]
+#                   Or the single word  all  for wire services and other
+#                   sources that cover everywhere.
+#
+#     reliability   How much we trust it, from 1 to 5.
+#                     1  official figures, primary documents
+#                     2  major institutions and established think tanks
+#                     3  solid reporting              <- a safe default
+#                     4  useful but needs corroborating
+#                     5  low confidence, keep for context only
+#                   This is a JUDGEMENT CALL and it is meant to be. It is
+#                   never calculated. When two sources disagree about the
+#                   same thing, this decides which one we lead with, so it
+#                   is worth thinking about for a moment.
+#
+#     needs_javascript
+#                   Leave this as false to begin with. If the site turns
+#                   out to come back blank or nearly empty, change it to
+#                   true and we will open it in a real browser instead.
+#                   True is slower, so it is not the default.
+#
+#     wait_seconds  How long to pause between pages on this site. Being
+#                   polite keeps us welcome. Raise it if a site starts
+#                   refusing us.
+#
+#     active        true to read from it, false to stop.
+#
+#   ----------------------------------------------------------------------
+#   A NOTE ON THE LIST BELOW
+#
+#   These starting entries are placeholders to show the format, chosen
+#   because they are well-known public research organisations. THEY HAVE
+#   NOT BEEN REVIEWED AND APPROVED for this project yet, and the
+#   reliability numbers are first guesses, not decisions. Go through them
+#   and adjust before relying on anything.
+#
+# ==============================================================================
+
+
+sources:
+
+  # --- Think tanks and research institutions --------------------------------
+
+  - name: CSIS China Power Project
+    url: https://chinapower.csis.org/
+    countries: [China]
+    reliability: 2
+    needs_javascript: false
+    wait_seconds: 3
+    active: true
+
+  # Covers the war extensively, which in practice means most of its
+  # writing is about Russian forces. Tagged Russia only, because Ukraine
+  # is not one of the countries we track.
+  - name: Institute for the Study of War
+    url: https://www.understandingwar.org/publications
+    countries: [Russia]
+    reliability: 2
+    needs_javascript: false
+    wait_seconds: 3
+    active: true
+
+  - name: Jamestown Foundation China Brief
+    url: https://jamestown.org/publications/cb/
+    countries: [China]
+    reliability: 2
+    needs_javascript: false
+    wait_seconds: 100          # they ask for this. 25 articles = ~42 minutes.
+    active: true
+
+  # --- Translations of PRC primary material ---------------------------------
+  #
+  # These three matter more than their number suggests. They are PRC
+  # primary sources rendered into English by people who do this
+  # professionally -- so they carry primary-source substance without
+  # needing us to read Chinese, and they are a yardstick for judging
+  # whether a Chinese-language source is telling us anything new.
+
+  - name: CSIS Interpret China
+    url: https://interpret.csis.org/
+    countries: [China]
+    reliability: 2
+    active: true
+
+  - name: CSET Georgetown Translations
+    url: https://cset.georgetown.edu/publications/?fwp_content_type=translation
+    countries: [China]
+    reliability: 2
+    active: true
+
+  # --- Research institutions ------------------------------------------------
+
+  - name: CSIS Asia Maritime Transparency Initiative
+    url: https://amti.csis.org/
+    countries: [China]
+    reliability: 2
+    active: true
+
+  - name: Federation of American Scientists
+    url: https://fas.org/publication/nuclear-notebook-china-2025/
+    countries: [China, Russia, Iran, North Korea]
+    reliability: 2
+    active: true
+
+  - name: James Martin Center for Nonproliferation Studies
+    url: https://nonproliferation.org/
+    countries: [China, Russia, Iran, North Korea]
+    reliability: 2
+    active: true
+
+  # --- Official, allied ------------------------------------------------------
+
+  - name: US-China Economic and Security Review Commission
+    url: https://www.uscc.gov/annual-reports
+    countries: [China]
+    reliability: 1
+    active: true
+
+  - name: Japan Ministry of Defense Joint Staff
+    url: https://www.mod.go.jp/js/press/index.html
+    countries: [China, Russia, North Korea]
+    reliability: 1
+    active: true
+
+  - name: CISA Cybersecurity Advisories
+    url: https://www.cisa.gov/news-events/cybersecurity-advisories
+    countries: [China, Russia, Iran, North Korea]
+    reliability: 1
+    active: true
+
+  # --- Official, PRC ---------------------------------------------------------
+  #
+  # A NOTE ON WHAT TRUST RATING 1 MEANS HERE, because it is easy to
+  # misread. It means this is the AUTHORITATIVE RECORD OF WHAT THE PRC
+  # OFFICIALLY SAID -- which is exactly what we want when the question is
+  # "what is Beijing's stated position". It is not a claim that the
+  # content is objectively true. Those are different things, and for a
+  # state source the first is what a trust rating can honestly express.
+
+  - name: PRC Ministry of Foreign Affairs
+    url: https://www.mfa.gov.cn/
+    countries: [China]
+    reliability: 1
+    active: true
+
+  # --- Sites that will not let us read them automatically -------------------
+  #
+  # Checked: all four refuse automated access. US military and defence
+  # domains commonly do. Their material is public and a person may read
+  # and download it -- so these go through the by-hand route, like RAND.
+
+  - name: China Aerospace Studies Institute
+    url: https://www.airuniversity.af.edu/CASI/Articles/
+    countries: [China]
+    reliability: 1
+    read_by_hand: true
+    active: true
+
+  - name: Office of Naval Intelligence
+    url: https://www.oni.navy.mil/ONI-Reports/Foreign-Naval-Capabilities/
+    countries: [China, Russia, Iran, North Korea]
+    reliability: 1
+    read_by_hand: true
+    active: true
+
+  - name: US Department of Defense News Releases
+    url: https://www.war.gov/News/Releases/
+    countries: [China, Russia, Iran, North Korea]
+    reliability: 1
+    read_by_hand: true
+    active: true
+
+  - name: DoD Annual Report to Congress on the PRC
+    url: https://media.defense.gov/
+    countries: [China]
+    reliability: 1
+    read_by_hand: true
+    active: true
+
+  # --- A source we may read, but may not visit automatically ----------------
+  #
+  # RAND blocks automated reading of their entire site -- every page, not
+  # just some of them. We checked. So we do not try, and we do not pretend
+  # to be a person's web browser to get around it.
+  #
+  # "read_by_hand: true" means: never visit this automatically. Instead,
+  # open their site in your own browser like anyone else, download the
+  # reports you want, and drop them into sources/uploads/. Then add a
+  # block in the pdfs: section below with "from_source: RAND Corporation"
+  # so the report is filed under RAND with RAND's trust rating.
+  #
+  # Use this same setting for anything else we are allowed to read but not
+  # to crawl -- subscription newsletters, paywalled journals, and so on.
+  #
+  # (Worth doing separately: RAND has a permissions contact, and research
+  # organisations often grant access for non-commercial research. That is
+  # the only route that ends with us being able to read them automatically.)
+
+  - name: RAND Corporation
+    url: https://www.rand.org/research-commentary.html
+    countries: [China]
+    reliability: 2
+    read_by_hand: true
+    active: true
+
+  # --- An example of a source that covers every country ---------------------
+  #
+  # Note "countries: all" instead of a list. Use this for wire services
+  # and anything else that is not specific to one place. It saves listing
+  # every country by hand, and it means new countries are covered
+  # automatically the moment they are added.
+
+  # CHECKED, AND THEY SAY NO. Reuters' own rules refuse automated
+  # reading, so the browser path would not help either -- this is a
+  # refusal, not a technical obstacle. Wire copy is also licensed
+  # material, so using it properly is a commercial conversation rather
+  # than a scraping problem. Left here, switched to "by hand", so nobody
+  # adds it again assuming it just needs the browser path.
+  - name: Reuters World News
+    url: https://www.reuters.com/world/
+    countries: all
+    reliability: 2
+    read_by_hand: true
+    active: true
+
+  # --- An example of a source that is switched off -------------------------
+  #
+  # Left here as a demonstration. Nothing is read from it, and nothing
+  # that was previously saved from it has been touched.
+
+  - name: Example Switched-Off Source
+    url: https://example.com/
+    countries: [China]
+    reliability: 4
+    needs_javascript: false
+    wait_seconds: 3
+    active: false
+
+
+# ==============================================================================
+#
+#   CANDIDATES AWAITING YOUR APPROVAL  —  all switched off
+#
+#   Every block below has "active: false", which means we never read from
+#   it. Nothing here has been visited beyond one check that it CAN be read.
+#
+#   TO APPROVE ONE:  change  active: false  to  active: true
+#   TO REJECT ONE:   delete the whole block
+#
+#   Then run:  python -m scrapers check  and  python -m scrapers apply
+#
+#   Each has a note on what it covers and why that trust rating. The
+#   rating is a judgement call, so overrule any you disagree with.
+#
+#   All sixteen were checked and read cleanly. Government sites for
+#   Russia and Iran are further down, under "CANNOT BE REACHED".
+#
+# ==============================================================================
+
+  # --- RUSSIA ---------------------------------------------------------------
+
+  # Daily analysis of Russian politics, military and foreign policy.
+  # Same publisher as the China Brief already on the list. Trust 2.
+  - name: Jamestown Eurasia Daily Monitor
+    url: https://jamestown.org/programs/edm/
+    countries: [Russia]
+    reliability: 2
+    wait_seconds: 100        # same publisher, same 100s request
+    active: false
+
+  # Long-standing Russian military studies programme; work for the US Navy.
+  # Strong on force structure and doctrine. Trust 2.
+  - name: CNA Russia Studies Program
+    url: https://www.cna.org/centers/cna/sppp/rsp
+    countries: [Russia]
+    reliability: 2
+    active: false
+
+  # Carnegie's Russia and Eurasia analysis. Politics and economy more than
+  # hardware, which complements the military-heavy sources. Trust 2.
+  - name: Carnegie Politika
+    url: https://carnegieendowment.org/politika
+    countries: [Russia]
+    reliability: 2
+    active: false
+
+  # Foreign Policy Research Institute, Eurasia programme. Trust 2.
+  - name: FPRI Eurasia Program
+    url: https://www.fpri.org/research/eurasia/
+    countries: [Russia]
+    reliability: 2
+    active: false
+
+  # UK defence institute. Useful non-US perspective on Russian capability,
+  # and strong on the war's lessons for force design. Trust 2.
+  - name: RUSI Russia and Eurasia
+    url: https://www.rusi.org/explore-our-research/regions/russia-and-eurasia
+    countries: [Russia]
+    reliability: 2
+    active: false
+
+  # Primary: every new US sanctions designation, as issued. Authoritative
+  # for "who was designated and when". Trust 1.
+  - name: US Treasury Sanctions Actions
+    url: https://home.treasury.gov/policy-issues/financial-sanctions/recent-actions
+    countries: [Russia, Iran, North Korea, China]
+    reliability: 1
+    wait_seconds: 5          # measured slow but readable
+    active: false
+
+  # --- IRAN -----------------------------------------------------------------
+
+  # Primary: the IAEA's own reporting on Iran's nuclear programme. The
+  # authoritative record on enrichment and inspections. Trust 1.
+  - name: IAEA Iran Coverage
+    url: https://www.iaea.org/newscenter/focus/iran
+    countries: [Iran]
+    reliability: 1
+    active: false
+
+  # Deep bench on Iran and the wider region. Trust 2.
+  - name: Washington Institute Policy Analysis
+    url: https://www.washingtoninstitute.org/policy-analysis
+    countries: [Iran]
+    reliability: 2
+    active: false
+
+  # Daily tracking of Iranian and proxy military activity. The closest
+  # thing to ISW's Russia coverage, for Iran. Trust 2.
+  - name: Critical Threats Project
+    url: https://www.criticalthreats.org/
+    countries: [Iran]
+    reliability: 2
+    active: false
+
+  # Specialist on nuclear, missile and arms control questions across all
+  # four countries. Careful and well sourced. Trust 2.
+  - name: Arms Control Association
+    url: https://www.armscontrol.org/
+    countries: [Iran, North Korea, Russia, China]
+    reliability: 2
+    active: false
+
+  # --- NORTH KOREA ---------------------------------------------------------
+
+  # THE MOST VALUABLE FIND. Aggregates DPRK state media -- Rodong Sinmun,
+  # KCNA -- from outside the country, so it is reachable where the DPRK's
+  # own sites are not. Effectively primary source material.
+  #
+  # Trust 1 in the same sense as the PRC foreign ministry: it is the
+  # authoritative record of what Pyongyang SAID, which is exactly what we
+  # want. It is not a claim the content is true.
+  - name: KCNA Watch
+    url: https://kcnawatch.org/
+    countries: [North Korea]
+    reliability: 1
+    active: false
+
+  # The standard analytical source on DPRK nuclear and missile
+  # programmes, run by the Stimson Center. Trust 2.
+  - name: 38 North
+    url: https://www.38north.org/
+    countries: [North Korea]
+    reliability: 2
+    active: false
+
+  # CSIS satellite imagery analysis of DPRK sites. Strong on the physical
+  # evidence -- construction, test preparation. Trust 2.
+  - name: CSIS Beyond Parallel
+    url: https://beyondparallel.csis.org/
+    countries: [North Korea]
+    reliability: 2
+    active: false
+
+  # CSIS missile programme tracking across all four countries. Trust 2.
+  - name: CSIS Missile Threat
+    url: https://missilethreat.csis.org/
+    countries: [North Korea, Iran, China, Russia]
+    reliability: 2
+    active: false
+
+  # Primary, allied: the South Korean ministry responsible for DPRK
+  # policy. Official ROK position and assessments. Trust 1.
+  - name: ROK Ministry of Unification
+    url: https://www.unikorea.go.kr/eng_unikorea/
+    countries: [North Korea]
+    reliability: 1
+    active: false
+
+  # Long-running Northeast Asia security policy forum. Useful for
+  # energy, nuclear and regional risk analysis. Trust 3.
+  - name: Nautilus Institute
+    url: https://nautilus.org/
+    countries: [North Korea]
+    reliability: 3
+    active: false
+
+
+# ==============================================================================
+#
+#   CANNOT BE REACHED FROM HERE  —  awaiting the import route
+#
+#   These were all checked. None of them refuses us: the connection simply
+#   never completes, from this network. The same is true in an ordinary
+#   browser here, so it is the network path and not anything about how we
+#   are asking.
+#
+#   "import_only: true" means we never try to visit them. Their pages are
+#   collected by a tool that CAN reach them (Tadaweb, using a China
+#   proxy), exported to a file, and imported. The citation stays the
+#   original web address.
+#
+#   Left switched off until that route is working, so they do not sit in
+#   the list looking like something broken.
+#
+# ==============================================================================
+
+  # --- PRC government and state-owned ---------------------------------------
+
+  - name: PRC Ministry of National Defense
+    url: http://www.mod.gov.cn
+    countries: [China]
+    reliability: 1
+    import_only: true
+    active: false
+    notes: Chinese original. Also serves eng.mod.gov.cn from the same servers.
+
+  - name: PLA Daily
+    url: http://www.81.cn
+    countries: [China]
+    reliability: 1
+    import_only: true
+    active: false
+    notes: The only one that refuses at network level rather than hanging.
+
+  - name: PRC National People's Congress
+    url: http://www.npc.gov.cn/npc/c2/c186/c208/
+    countries: [China]
+    reliability: 1
+    import_only: true
+    active: false
+    notes: Primary source for defence-related legislation.
+
+  - name: SASTIND
+    url: http://www.sastind.gov.cn/
+    countries: [China]
+    reliability: 1
+    import_only: true
+    active: false
+    notes: State body for defence science, technology and industry.
+
+  - name: PRC National Bureau of Statistics
+    url: https://www.stats.gov.cn/
+    countries: [China]
+    reliability: 1
+    import_only: true
+    active: false
+
+  - name: China National Vulnerability Database
+    url: https://www.cnnvd.org.cn/
+    countries: [China]
+    reliability: 1
+    import_only: true
+    active: false
+
+  - name: PRC Military Procurement Network
+    url: https://www.gfbzb.gov.cn/news/index.action?item=ZCFG_DFFG
+    countries: [China]
+    reliability: 1
+    import_only: true
+    active: false
+
+  # --- Russian government ---------------------------------------------------
+
+  - name: Russian Ministry of Defence
+    url: https://eng.mil.ru/
+    countries: [Russia]
+    reliability: 1
+    import_only: true
+    active: false
+
+  - name: Kremlin Presidential Announcements
+    url: http://en.kremlin.ru/events/president/news
+    countries: [Russia]
+    reliability: 1
+    import_only: true
+    active: false
+
+  - name: Russian Ministry of Foreign Affairs
+    url: https://mid.ru/en/foreign_policy/news/
+    countries: [Russia]
+    reliability: 1
+    import_only: true
+    active: false
+
+  # --- Iranian government --------------------------------------------------
+
+  - name: Iranian Ministry of Foreign Affairs
+    url: https://en.mfa.ir/
+    countries: [Iran]
+    reliability: 1
+    import_only: true
+    active: false
+
+  - name: IRNA Iranian State News Agency
+    url: https://en.irna.ir/
+    countries: [Iran]
+    reliability: 2
+    import_only: true
+    active: false
+    notes: State news agency. Authoritative for the official line, not for fact.
+
+
+# ==============================================================================
+#
+#   PDF REPORTS
+#
+#   For a report somebody has sent you, or that you downloaded by hand.
+#
+#   HOW TO ADD ONE
+#     1. Put the PDF file into this folder:
+#
+#            sources/uploads/
+#
+#     2. Copy one of the blocks below and paste it at the bottom of the
+#        list. If the list is empty, just add your block under "pdfs:".
+#     3. Fill it in. The "file:" line must match the file name exactly,
+#        including the ".pdf" on the end.
+#     4. Save, then run:   python -m scrapers check
+#
+#   WHAT HAPPENS THEN
+#     From that point on the report is treated exactly like a website --
+#     same summarising, same duplicate-checking, same citations. Nothing
+#     further along cares which it came from.
+#
+#   TWO THINGS THAT WILL BE REPORTED BACK TO YOU
+#
+#     "There is a file here nobody described"
+#         You put a PDF in the folder but did not add a block for it.
+#         We will not guess: without a reliability number we could not
+#         weigh it against other sources, and without a country we would
+#         not know where to file it. Add a block and it will go in.
+#
+#     "This PDF is a scan, we cannot read it"
+#         Some official reports are photographs of pages rather than
+#         text. There is nothing in the file for us to read. We tell you
+#         and import nothing, rather than importing a blank document that
+#         would look like a real source with nothing in it.
+#         Reading scanned pages is something we may add later.
+#
+#   WHY THE PDFs THEMSELVES ARE NOT SHARED
+#     The files in sources/uploads/ stay on your own machine, because
+#     many reports are not ours to redistribute. THIS list, which merely
+#     describes them, is shared with the team.
+#
+#   EXTRA SETTINGS FOR PDFs
+#     file        the file name, exactly as it appears in the folder
+#     published   the date on the report itself, in YYYY-MM-DD form.
+#                 Leave blank if you do not know -- a wrong date is much
+#                 worse than a missing one, because we would file the
+#                 report's contents under the wrong point in time.
+#     from_source OPTIONAL. The name of a source already listed above,
+#                 written exactly as it appears there. Use this for
+#                 reports from a source marked "read_by_hand" -- the
+#                 report is then filed under that source, with its name
+#                 and its trust rating, instead of becoming a source of
+#                 its own. You can then leave out "reliability" and
+#                 "countries", because they come from the source.
+#
+#                 For example, a RAND report you downloaded yourself:
+#
+#                   - file: rand-china-naval-2026.pdf
+#                     name: Chinese Naval Modernisation
+#                     from_source: RAND Corporation
+#                     published: 2026-02-11
+#                     reliability: 2
+#                     countries: [China]
+#                     active: true
+#
+# ==============================================================================
+
+pdfs:
+
+  # These two are examples, put here during setup so you can see the
+  # format and so the checks have something real to run against.
+  # Delete them once you add reports of your own.
+
+  - file: naval-review-2026.pdf
+    name: PRC Naval Modernisation Review 2026
+    countries: [China]
+    reliability: 2
+    published: 2026-03-14
+    active: true
+
+  # An example of a report that turns out to be a SCAN. Running
+  # "python -m scrapers pdfs" will tell you it cannot be read and will
+  # import nothing from it, rather than quietly adding a blank document.
+  - file: scanned-report.pdf
+    name: Example Scanned Report
+    countries: [China]
+    reliability: 3
+    active: true
